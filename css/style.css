@@ -1,0 +1,192 @@
+body {
+  background-color: #010a1a;
+  font-family: 'Figtree', sans-serif;
+  color: #d5daf0;
+}
+
+/* Navbar Section*/
+
+.navbar{
+  background-color: transparent;
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 0;
+  position: fixed;
+  width: 100%;
+  top: 0;
+}
+
+
+.navbar ul{
+  list-style-type: none;
+  display: flex;
+  
+}
+
+.navbar ul li a{
+  display: flex;
+  margin-right: 15px; 
+  text-decoration: none;
+  color: #d5daf0;
+  font-size: 18px;
+  padding: 8px 20px;
+  font-weight: 500;
+  background-color: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(100px);
+  border-radius: 10px;
+}
+
+.navbar ul li a:hover{
+  background-color: rgba(255, 255, 255, 0.5);
+  transition: 0.3s;
+}
+
+
+/* Hero Section */
+
+#hero{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 120px;
+  padding-top: 160px;
+}
+
+#hero-judul{
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+#hero-p{
+  font-size: 28px;
+}
+#btn-hero{
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 20px;
+  
+  background-color: rgba(255, 255, 255, 0.3);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+#btn-hero a{
+  text-decoration: none;
+  color: #d5daf0;
+}
+#btn-hero:hover{
+  background-color: rgba(255, 255, 255, 0.5);
+  transition: 0.3s;
+
+}
+
+#role{
+  padding-top: 40px;
+  font-size: 24px;
+  opacity: 0.4;
+  z-index: -1;
+}
+
+/* About Section */
+
+#about{
+  padding: 0 120px;
+  padding-top: 100px;
+}
+
+#about-judul{
+  font-size: 45px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+#about-desk{
+  font-size: 28px;
+  text-align: center;
+}
+#about-me{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+#about-text{
+  width: 50%;
+  font-size: 18px;
+  line-height: 1.6;
+    flex-direction: column;
+}
+#about-img{
+  width: 45%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.image-abt{
+  width: 300px;
+  border-radius: 20px;
+}
+
+/* Project Section */
+#project{
+  padding: 0 120px;
+  padding-top: 100px;
+}
+
+.project-judul{
+  font-size: 45px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.project-desk{
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.carousel-container{
+  position: relative;
+  width: 800px;
+  display: flex;
+  overflow: hidden;
+  margin: auto;
+  margin-top: 40px;
+}
+.carousel-track{
+  display:flex;
+  transition: transform 0.5s ease;
+  
+}
+.carousel-track a{
+  min-width: 100%;
+}
+.carousel-track img{
+  width: 100%;
+  display: block;
+  cursor: pointer;
+}
+.nav {
+  postion: absolute;
+  top: 50%;
+  background-color: #010a1a;
+  color: #fff;
+  border: none;
+  font-size: 48px;
+  padding: 5px 20px;
+  z-index: 1;
+  flex-direction: column;
+}
+
+.prev {
+  left: 10px;
+}
+.next {
+  right: 10px;
+}
+/* Footer Section */
+
+#img-f{
+  width: 40px;
+  margin-right: 15px;
+}
