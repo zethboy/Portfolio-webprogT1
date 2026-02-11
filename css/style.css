@@ -16,6 +16,7 @@ body {
   position: fixed;
   width: 100%;
   top: 0;
+  z-index: 100;
 }
 
 
@@ -184,6 +185,92 @@ body {
 .next {
   right: 10px;
 }
+
+/* Contact Section */
+
+#contact{
+  padding: 0 120px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  
+}
+.contact-sec{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.contact-desk{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 50%;
+
+ 
+}
+
+.contact-judul{
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+.contact-text{
+  font-size: 28px;
+  text-align: left;
+  margin-bottom: 40px;
+}
+.form-contact{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 50%;
+  margin-top: 100px;
+}
+.input-name, .input-email{
+  padding: 10px 20px;
+  margin-bottom: 10px;
+  width: 60%;
+  font-size: 17px;
+  border: none;
+  text-align: left;
+  align-items: flex-start;
+  border-radius: 10px;
+  background-color: #d5daf0;
+}
+.input-message{
+  padding: 10px 20px;
+  margin-bottom: 10px;
+  width: 60%;
+  height: 150px;
+  font-size: 18px;
+  border: none;
+  text-align: left;
+  align-items: flex-start;
+  border-radius: 10px;
+  background-color: #d5daf0;
+}
+.btn-contact{
+  padding: 10px 20px;
+  font-size: 18px;
+  background-color: rgba(255, 255, 255, 0.3);
+  color: #d5daf0;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.btn-contact:hover{
+  background-color: rgba(255, 255, 255, 0.5);
+  transition: 0.3s;
+}
+.btn-contact:active{
+  transform: scale(0.98);
+  background-color: rgba(255, 255, 255, 0.5);
+
+
+}
+
+
 /* Footer Section */
 
 #img-f{
