@@ -16,36 +16,41 @@
     <nav class="navbar">
       <h3 class="logo">Yogi Nugraha</h3>
       <ul id="list-nav">
-        <li><a href="#about">About</a></li>
-        <li><a href="#project">Project</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#about" data-en="About" data-id="Tentang">About</a></li>
+        <li><a href="#project" data-en="Project" data-id="Proyek">Project</a></li>
+        <li><a href="#contact" data-en="Contact" data-id="Kontak">Contact</a></li>
       </ul>
+      <div class="navbar-controls">
+        <button id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <button id="theme-toggle">🌙</button>
+        <button id="lang-toggle">EN</button>
+      </div>
     </nav>
   </header>
 
   <section id="hero">
     <div>
-      <h5 id="hero-judul">Data-Driven Web Solutions to Accelerate Business Growth</h5>
-      <p id="hero-p">I help businesses make smarter decisions and build high-performance digital experiences powered by data and modern engineering.</p>
+      <h5 id="hero-judul" data-en="Data-Driven Web Solutions to Accelerate Business Growth" data-id="Solusi Web Berbasis Data untuk Mempercepat Pertumbuhan Bisnis">Data-Driven Web Solutions to Accelerate Business Growth</h5>
+      <p id="hero-p" data-en="I help businesses make smarter decisions and build high-performance digital experiences powered by data and modern engineering." data-id="Saya membantu bisnis membuat keputusan yang lebih cerdas dan membangun pengalaman digital berkinerja tinggi berbasis data dan rekayasa modern.">I help businesses make smarter decisions and build high-performance digital experiences powered by data and modern engineering.</p>
     </div>
-    <button id="btn-hero">
-      <a href="#contact">Let's Collaborate!</a>
-    </button>
-    <p id="role">
-      Data Scientist | Machine Learning Engineer | Web Developer
-    </p>
+    <button id="btn-hero"><a href="#contact" data-en="Let's Collaborate!" data-id="Mari Berkolaborasi!">Let's Collaborate!</a></button>
+    <p id="role" data-en="Data Scientist | Machine Learning Engineer | Web Developer" data-id="Data Scientist | ML Engineer | Web Developer">Data Scientist | Machine Learning Engineer | Web Developer</p>
   </section>
 
   <section id="about">
     <div class="about">
-      <h3 id="about-judul">Building Data and Digital Solutions.</h3>
-      <p id="about-desk">A Full Stack specialist skilled in implementing Machine Learning to make smart decisions and create modern web applications.</p>
+      <h3 id="about-judul" data-en="Building Data and Digital Solutions." data-id="Membangun Solusi Data dan Digital.">Building Data and Digital Solutions.</h3>
+      <p id="about-desk" data-en="A Full Stack specialist skilled in implementing Machine Learning to make smart decisions and create modern web applications." data-id="Seorang Full Stack yang ahli dalam menerapkan Machine Learning untuk pengambilan keputusan cerdas dan membuat aplikasi web modern.">A Full Stack specialist skilled in implementing Machine Learning to make smart decisions and create modern web applications.</p>
       <div id="about-me">
         <div id="about-img"><img src="src/yogi.jpeg" class="image-abt" alt="About Me Image"></div>
         <div id="about-text">
-          <p>Hello! I'm Yogi Nugraha, a passionate Data Scientist and Web Developer dedicated to transforming data into actionable insights and building dynamic web applications. With a strong foundation in machine learning and full-stack development, I specialize in creating solutions that drive business growth and enhance user experiences.</p>
-          <p>My expertise lies in leveraging data to inform decision-making processes and developing robust web applications that are both scalable and user-friendly. I thrive on solving complex problems and am committed to continuous learning to stay at the forefront of technological advancements.</p>
-          <p>Whether it's analyzing data trends or crafting seamless digital experiences, I am enthusiastic about contributing my skills to innovative projects that make a meaningful impact.</p>
+          <p data-en="Hello! I'm Yogi Nugraha, a passionate Data Scientist and Web Developer dedicated to transforming data into actionable insights and building dynamic web applications." data-id="Halo! Saya Yogi Nugraha, Data Scientist dan Web Developer yang berdedikasi mengubah data menjadi wawasan yang dapat ditindaklanjuti dan membangun aplikasi web dinamis.">Hello! I'm Yogi Nugraha, a passionate Data Scientist and Web Developer dedicated to transforming data into actionable insights and building dynamic web applications.</p>
+          <p data-en="My expertise lies in leveraging data to inform decision-making processes and developing robust web applications that are both scalable and user-friendly." data-id="Keahlian saya adalah memanfaatkan data untuk proses pengambilan keputusan dan mengembangkan aplikasi web yang tangguh, skalabel, dan ramah pengguna.">My expertise lies in leveraging data to inform decision-making processes and developing robust web applications that are both scalable and user-friendly.</p>
+          <p data-en="Whether it's analyzing data trends or crafting seamless digital experiences, I am enthusiastic about contributing my skills to innovative projects that make a meaningful impact." data-id="Baik itu menganalisis tren data atau merancang pengalaman digital yang mulus, saya antusias untuk berkontribusi pada proyek inovatif yang berdampak nyata.">Whether it's analyzing data trends or crafting seamless digital experiences, I am enthusiastic about contributing my skills to innovative projects that make a meaningful impact.</p>
       </div>
     </div>
 
@@ -53,10 +58,8 @@
 
   <section id="project">
     <div class="project">
-      <h2 class="project-judul">
-        Some of My Projects
-      </h2>
-      <p class="project-desk">Here are some of my projects that showcase my skills in data science, web development, and machine learning engineering.</p>
+      <h2 class="project-judul" data-en="Some of My Projects" data-id="Beberapa Proyek Saya">Some of My Projects</h2>
+      <p class="project-desk" data-en="Here are some of my projects that showcase my skills in data science, web development, and machine learning engineering." data-id="Berikut beberapa proyek saya yang menampilkan keahlian di data science, web development, dan rekayasa machine learning.">Here are some of my projects that showcase my skills in data science, web development, and machine learning engineering.</p>
       <div class="carousel-container">
         <button class="nav prev">‹</button>
         <div class="carousel-track">
@@ -85,14 +88,14 @@
   <section id="contact">
     <div class="contact-sec">
       <div class="contact-desk">
-      <h2 class="contact-judul">Let's Collaborate!</h2>
-      <p class="contact-text">I am open to new opportunities and exciting projects. Feel free to reach out if you have any questions or would like to discuss how we can work together.</p>
+      <h2 class="contact-judul" data-en="Let's Collaborate!" data-id="Mari Berkolaborasi!">Let's Collaborate!</h2>
+      <p class="contact-text" data-en="I am open to new opportunities and exciting projects. Feel free to reach out if you have any questions or would like to discuss how we can work together." data-id="Saya terbuka untuk peluang baru dan proyek menarik. Silakan hubungi jika ingin berdiskusi atau bekerja sama.">I am open to new opportunities and exciting projects. Feel free to reach out if you have any questions or would like to discuss how we can work together.</p>
       </div>
       <form action="" class="form-contact">
-        <input class="input-name" type="text" name="name" placeholder="Your Name" required>
-        <input class="input-email" type="text" name="email" placeholder="Your Email" required>
-        <textarea class="input-message" name="message" id="message" placeholder="Your Message" required></textarea>
-        <button type="submit" class="btn-contact">Send Message</button>
+        <input class="input-name" id="input-name" type="text" name="name" placeholder="Your Name" data-en-placeholder="Your Name" data-id-placeholder="Nama Anda" required>
+        <input class="input-email" id="input-email" type="text" name="email" placeholder="Your Email" data-en-placeholder="Your Email" data-id-placeholder="Email Anda" required>
+        <textarea class="input-message" id="input-message" name="message" placeholder="Your Message" data-en-placeholder="Your Message" data-id-placeholder="Pesan Anda" required></textarea>
+        <button type="submit" class="btn-contact" id="btn-send" data-en="Send Message" data-id="Kirim Pesan">Send Message</button>
       </form>
       <p class="form-status" id="form-status"></p>
     </div>
