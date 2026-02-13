@@ -58,6 +58,10 @@ body.light .navbar{
   font-weight:700;
   letter-spacing:1.2px;
   font-size:1.05rem;
+  min-width:0;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
 }
 
 .navbar ul{
@@ -67,6 +71,8 @@ body.light .navbar{
   margin:0;
   padding:0;
   align-items:center;
+  flex:1;
+  justify-content:center;
 }
 
 .navbar ul li a{
@@ -94,7 +100,7 @@ body.light .navbar{
   align-items:center;
   justify-content:center;
   text-align:center;
-  padding:140px 24px 80px;
+  padding:120px 120px 80px;
   min-height:100vh;
 }
 
@@ -107,9 +113,10 @@ body.light .navbar{
 
 #hero-p{
   font-size:clamp(1rem,2.5vw,1.3rem);
-  margin:0 0 24px;
+  margin:0 auto 24px;
   opacity:0.9;
   max-width:600px;
+  text-align:center;
 }
 
 #btn-hero{
@@ -122,6 +129,7 @@ body.light .navbar{
   transition:var(--transition);
   font-weight:600;
   font-size:0.95rem;
+  color:#c85a7a;
 }
 
 #btn-hero:hover{
@@ -144,7 +152,15 @@ body.light .navbar{
 @media (max-width:768px){
   #hero{padding:100px 16px 60px;min-height:auto}
   #hero-judul{font-size:clamp(1.4rem,6vw,2.2rem)}
-  #hero-p{font-size:clamp(0.95rem,2.2vw,1.1rem)}
+  #hero-p{font-size:clamp(0.95rem,2.2vw,1.1rem);margin:0 auto 24px}
+}
+
+@media (max-width:480px){
+  #hero{padding:80px 16px 50px;min-height:100vh}
+  #hero-judul{font-size:clamp(1.2rem,5vw,2rem)}
+  #hero-p{font-size:clamp(0.9rem,2vw,1rem);padding:0 8px}
+  #btn-hero{padding:10px 20px;font-size:0.9rem}
+  #role{font-size:0.85rem;margin-top:16px}
 }
 
 /* ===== ABOUT SECTION ===== */
@@ -221,6 +237,15 @@ body.light .about{
   #about-img{width:240px}
 }
 
+@media (max-width:480px){
+  #about{padding:40px 12px}
+  .about{padding:16px}
+  #about-judul{font-size:clamp(1.4rem,4vw,2rem)}
+  #about-desk{font-size:clamp(0.9rem,1.8vw,1rem)}
+  #about-img{width:100%;max-width:240px}
+  #about-text p{font-size:clamp(0.85rem,1.3vw,0.95rem);margin:0 0 12px}
+}
+
 /* ===== PROJECT SECTION ===== */
 
 #project{
@@ -254,16 +279,20 @@ body.light .about{
   display: flex;
   align-items:center;
   gap:16px;
+  padding:0 4px;
+  overflow:hidden;
 }
 
 .carousel-track{
   display:flex;
   transition: transform 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+  flex:1;
   width:100%;
+  flex-wrap:nowrap;
 }
 
 .carousel-track a{
-  min-width: 100%;
+  flex:0 0 100%;
   display:flex;
   border-radius:8px;
   overflow:hidden;
@@ -300,6 +329,11 @@ body.light .carousel-track a{
   cursor:pointer;
   border-radius:6px;
   transition:var(--transition);
+  opacity:0.8;
+}
+
+.nav:hover{
+  opacity:1;
 }
 
 .nav:hover{
@@ -309,6 +343,7 @@ body.light .carousel-track a{
 
 .prev {
   left: 0;
+  padding-left:4px;
 }
 
 .next {
@@ -316,9 +351,25 @@ body.light .carousel-track a{
 }
 
 @media (max-width:768px){
-  #project{padding:60px 16px}
+  #project{padding:60px 12px}
   .carousel-track img{height:250px}
-  .prev, .next{font-size:18px;padding:4px 8px}
+  .prev, .next{font-size:18px;padding:4px 6px}
+  .carousel-container{gap:8px;padding:0}
+  .nav{
+    position:absolute;
+    z-index:2;
+  }
+}
+
+@media (max-width:480px){
+  #project{padding:30px 10px}
+  .project-judul{font-size:clamp(1.4rem,4vw,2rem)}
+  .project-desk{font-size:clamp(0.9rem,1.8vw,1rem);margin:0 0 20px}
+  .carousel-track img{height:160px}
+  .carousel-container{gap:4px;padding:0;overflow:hidden}
+  .prev, .next{font-size:13px;padding:1px 4px;background:rgba(200,90,122,0.2);border:none;height:28px;width:28px;display:flex;align-items:center;justify-content:center}
+  .prev{left:1px}
+  .next{right:1px}
 }
 
 /* ===== CONTACT SECTION ===== */
@@ -338,6 +389,7 @@ body.light .carousel-track a{
 
 .contact-desk{
   flex:1;
+  width:100%;
 }
 
 .contact-judul{
@@ -357,6 +409,7 @@ body.light .carousel-track a{
   display: flex;
   flex-direction: column;
   gap:16px;
+  width:100%;
 }
 
 .input-name, .input-email, .input-message{
@@ -418,7 +471,32 @@ body.light .input-message:focus{
 
 @media (max-width:768px){
   #contact{padding:60px 16px}
-  .contact-sec{flex-direction:column;gap:40px}
+  .contact-sec{flex-direction:column;gap:32px;align-items:center}
+  .contact-desk{text-align:center}
+  .form-contact{max-width:100%}
+}
+
+@media (max-width:480px){
+  #contact{padding:30px 12px}
+  .contact-sec{gap:24px;align-items:stretch}
+  .contact-desk{text-align:center;margin-bottom:8px}
+  .contact-judul{font-size:clamp(1.3rem,5vw,1.9rem);margin:0 0 12px}
+  .contact-text{font-size:clamp(0.85rem,1.8vw,1rem)}
+  .form-contact{gap:14px}
+  .input-name, .input-email, .input-message{
+    padding:11px 14px;
+    font-size:0.9rem;
+    width:100%;
+  }
+  .input-message{
+    min-height:100px;
+  }
+  .btn-contact{
+    padding:11px 24px;
+    font-size:0.9rem;
+    align-self:center;
+    width:100%;
+  }
 }
 
 
@@ -497,6 +575,15 @@ body.light .footer{
   .nav-footer ul{gap:12px}
 }
 
+@media (max-width:480px){
+  .footer{padding:24px 12px}
+  .footer-judul{font-size:1rem}
+  .footer-desk{font-size:0.85rem}
+  .nav-footer ul{gap:8px;flex-direction:column}
+  .nav-footer ul li a{font-size:0.85rem}
+  #img-f{width:28px;height:28px}
+}
+
 /* ===== CONTROLS ===== */
 
 .navbar-controls {
@@ -560,7 +647,17 @@ body.light .footer{
 
 /* ===== MOBILE NAV ===== */
 
-@media (max-width:720px){
+@media (max-width:768px){
+  .navbar{
+    padding:10px 14px;
+    gap:8px;
+  }
+  
+  .logo{
+    font-size:0.95rem;
+    flex-shrink:1;
+  }
+  
   #nav-toggle{display:inline-flex}
   
   .navbar ul{display:none}
@@ -569,15 +666,16 @@ body.light .footer{
     display:flex;
     flex-direction:column;
     position:absolute;
-    right:14px;
-    top:54px;
+    right:10px;
+    top:52px;
     background:rgba(15,20,25,0.95);
     backdrop-filter:blur(8px);
     border:1px solid var(--border-dark);
-    padding:8px 0;
+    padding:6px 0;
     border-radius:6px;
     min-width:140px;
     gap:0;
+    z-index:1000;
   }
   
   body.light .navbar.open ul{
@@ -588,7 +686,103 @@ body.light .footer{
   .navbar.open ul li a{
     padding:10px 16px;
     display:block;
+    font-size:0.9rem;
+    border-radius:0;
+    white-space:nowrap;
   }
+  
+  .navbar.open ul li a:hover{
+    background:rgba(200,90,122,0.15);
+  }
+  
+  .navbar-controls{
+    gap:6px;
+    flex-shrink:0;
+  }
+  
+  #nav-toggle{
+    width:36px;
+    height:36px;
+    padding:4px;
+  }
+  
+  #nav-toggle span{
+    width:16px;
+    height:1.5px;
+    margin:2px 0;
+  }
+  
+  #theme-toggle, #lang-toggle{
+    padding:5px 8px;
+    font-size:0.8rem;
+  }
+}
+  }
+}
+
+@media (max-width:480px){
+  .navbar{
+    padding:8px 10px;
+    gap:6px;
+  }
+  
+  .logo{
+    font-size:0.85rem;
+    flex-shrink:1;
+    min-width:100px;
+  }
+  
+  .navbar-controls{
+    gap:4px;
+    flex-shrink:0;
+  }
+  
+  #nav-toggle{
+    width:34px;
+    height:34px;
+    padding:3px;
+  }
+  
+  #nav-toggle span{
+    width:15px;
+    height:1.5px;
+    margin:2px 0;
+  }
+  
+  .navbar.open ul{
+    right:8px;
+    top:48px;
+    min-width:130px;
+  }
+  
+  #theme-toggle, #lang-toggle{
+    padding:4px 6px;
+    font-size:0.7rem;
+  }
+  
+  #hero{padding:80px 12px 50px}
+  #hero-judul{font-size:clamp(1.2rem,5vw,2rem)}
+  #hero-p{font-size:clamp(0.9rem,2vw,1rem);padding:0 6px}
+  #btn-hero{padding:10px 20px;font-size:0.9rem}
+  #role{font-size:0.8rem;margin-top:14px}
+  
+  #about{padding:40px 10px}
+  .about{padding:16px}
+  #about-judul{font-size:clamp(1.3rem,4vw,1.9rem)}
+  #about-desk{font-size:clamp(0.85rem,1.8vw,1rem)}
+  #about-img{width:100%;max-width:220px}
+  #about-text p{font-size:clamp(0.85rem,1.3vw,0.95rem);margin:0 0 12px}
+  
+  #project{padding:40px 10px}
+  .project-judul{font-size:clamp(1.3rem,4vw,1.9rem)}
+  .project-desk{font-size:clamp(0.85rem,1.8vw,1rem);margin:0 0 24px}
+  
+  #contact{padding:40px 10px}
+  .contact-sec{gap:20px}
+  .contact-judul{font-size:clamp(1.3rem,4vw,1.9rem)}
+  .contact-text{font-size:clamp(0.85rem,1.8vw,1rem)}
+  
+  .footer{padding:20px 10px}
 }
 
 /* ===== UTILITY ===== */
